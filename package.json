@@ -1,0 +1,32 @@
+{
+  "name": "basit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "typecheck": "tsc --noEmit",
+    "start": "npx serve out"
+  },
+  "dependencies": {
+    "@fontsource-variable/mona-sans": "^6.0.1",
+    "@fontsource/boldonse": "^6.0.0",
+    "@types/matter-js": "^0.20.2",
+    "lenis": "^1.3.32",
+    "matter-js": "^0.20.0",
+    "next": "^16.5.3",
+    "react": "19.3",
+    "react-dom": "19.3",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3"
+  }
+}
